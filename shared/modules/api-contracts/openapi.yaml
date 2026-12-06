@@ -345,7 +345,7 @@ paths:
                 error: "rate_limited"
                 message: "Too many requests."
         "503":
-          description: "A storage failure while the account is registered gets this answer. The body is fixed and no part of the failure is echoed."
+          description: "A storage failure while the account is registered gets this answer. The body is fixed and no part of the failure is echoed. A rate-limit store that cannot be checked gets it too (the limits fail closed), before anything else is done."
           content:
             application/json:
               schema:
@@ -431,7 +431,7 @@ paths:
                 error: "rate_limited"
                 message: "Too many requests."
         "503":
-          description: "A storage failure while the salt is looked up gets this answer. The body is fixed and no part of the failure is echoed."
+          description: "A storage failure while the salt is looked up gets this answer. The body is fixed and no part of the failure is echoed. A rate-limit store that cannot be checked gets it too (the limits fail closed), before anything else is done."
           content:
             application/json:
               schema:
@@ -565,7 +565,7 @@ paths:
                 error: "payload_too_large"
                 message: "Request body exceeds maximum allowed size"
         "503":
-          description: "A storage failure in the check of the credentials, the read of the keys or the issue of the session token gets this answer. The body is fixed and no part of the failure is echoed."
+          description: "A storage failure in the check of the credentials, the read of the keys or the issue of the session token gets this answer. The body is fixed and no part of the failure is echoed. A rate-limit store that cannot be checked gets it too (the limits fail closed), before anything else is done."
           content:
             application/json:
               schema:
@@ -1135,7 +1135,7 @@ paths:
                 error: "rate_limited"
                 message: "Too many requests."
         "503":
-          description: "A storage failure gets this answer. The body is fixed and no part of the failure is echoed."
+          description: "A storage failure gets this answer. The body is fixed and no part of the failure is echoed. A rate-limit store that cannot be checked gets it too (the limits fail closed), before anything else is done."
           content:
             application/json:
               schema:
@@ -1782,7 +1782,7 @@ paths:
                 error: "rate_limited"
                 message: "Too many requests."
         "503":
-          description: A storage failure or a failed session check gets this answer. The body is fixed and no part of the failure is echoed.
+          description: A storage failure or a failed session check gets this answer. The body is fixed and no part of the failure is echoed. A rate-limit store that cannot be checked gets it too (the limits fail closed), before anything else is done.
           content:
             application/json:
               schema:
@@ -3010,7 +3010,7 @@ paths:
                 error: "rate_limited"
                 message: "Too many requests."
         "503":
-          description: A storage failure, a stored time that cannot be formatted, or a failed session check gets this answer. The body is fixed and no part of the failure is echoed.
+          description: A storage failure, a stored time that cannot be formatted, or a failed session check gets this answer. The body is fixed and no part of the failure is echoed. A rate-limit store that cannot be checked gets it too (the limits fail closed), before anything else is done.
           content:
             application/json:
               schema:
