@@ -70,7 +70,9 @@ NODE_MIN_MINOR = 19
 # + 20 site-page (the website page, with its register wiring; measured on the assembled whole set).
 # 1100 = 1081 + 11 admin-panel + 2 web-router admin + 6 site-page admin (the admin view on the
 # website page; measured on the assembled whole set).
-PASSED_COUNT = 1100
+# 1102 = 1100 + 2 register-view (each box has a visible label tied by for and id; a left-out
+# install code field leaves out its label too; #758).
+PASSED_COUNT = 1102
 
 
 def _run(args, env=None):
