@@ -124,7 +124,7 @@ internal fun buildJobStore(
     db: SqliteDatabase,
     config: WhisperConfig,
     clock: Clock = Clock.systemUTC(),
-): JobStore = JobStore(db, clock, resultTtlMs = config.resultTtlSeconds * 1000L)
+): JobStore = JobStore(db, clock, resultTtlMs = config.resultTtlSeconds * 1000L, maxProcessing = config.workers)
 
 /**
  * Wires the purge loop main() runs beside the worker: it deletes the store's finished rows past their
@@ -162,7 +162,7 @@ fun main() {
             wordTimestamps = config.wordTimestamps,
         )
     )
-    val worker = QueueWorker(store, forwarder)
+    val worker = QueueWorker(store, forwarder, workers = config.workers)
     val purgeLoop = buildPurgeLoop(store)
     val api = buildTranscriptionApi(store, worker::wake, config, System::nanoTime)
 
