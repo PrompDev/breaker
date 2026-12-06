@@ -85,3 +85,11 @@ Server-side deploy rollback (`rollback.sh`, `git-pull.sh --previous`, the recove
 - **The release steps are written down** in `docs/10-release-checklist.md`, with the Phase 0 smoke test as a table of checks and an evidence row per release.
 
 **What it does not change.** The version rule, the tag form, the manifest, the scripts and the gates. Nothing is tagged or released by this; the bump commit and the tag stay the owner's.
+
+## Amendment 2026-12-06: the title and the user notice (status: proposed)
+
+**Status:** proposed, for the project owner to accept or reject.
+
+**Title.** The title of this ADR still says "+ rollback". That word is historical: the phone rollback was dropped on 2026-11-18 (amendment above, commit 0f21794a). The title is kept so links to it stay stable. Read it as "daily check + signed APK". Server-side deploy rollback is unchanged.
+
+**User notice (F20) is not built.** The Decision says the app notifies the user when an update is available. The built daily check posts no notification. An offered update is shown only to an admin, on the About screen ("Install update"). A non-admin user is not told and cannot install the update from the app. Building the notice is left open. This amendment records the gap and decides nothing about how to close it.
