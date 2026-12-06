@@ -105,5 +105,6 @@ existing ADR can then change: amended in place, or superseded by a new one.
 | [ADR-052](ADR-052-whisper-workers-one-job-per-account.md) | whisper-server runs one job at a time by default; an admin may allow up to N (BREAKER_WHISPER_WORKERS), never two jobs of one account at once; queue_position in the job status | proposed |
 | [ADR-054](ADR-054-phone-model-optional-outside-local-mode.md) | The phone speech model is optional outside Local mode; downloads ask first on mobile data and resume | proposed |
 | [ADR-055](ADR-055-one-published-port-path-routing-proxy.md) | One published port: a path-routing proxy in front of the stack; built, tested in the Python tier | proposed |
+| [ADR-057](ADR-057-training-service-runs-a-python-trainer.md) | The training service is Kotlin/Ktor and runs the trainer as a Python child process in the same image; samples kept until the user deletes them | proposed; the service is built, the trainer is not |
 
 Next free number: **ADR-053**.
