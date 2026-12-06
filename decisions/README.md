@@ -106,6 +106,7 @@ existing ADR can then change: amended in place, or superseded by a new one.
 | [ADR-053](ADR-053-auto-falls-back-to-the-phone-when-the-server-fails.md) | In Auto mode the phone takes over, once, with the same audio when the server attempt fails | proposed |
 | [ADR-054](ADR-054-phone-model-optional-outside-local-mode.md) | The phone speech model is optional outside Local mode; downloads ask first on mobile data and resume | proposed |
 | [ADR-055](ADR-055-one-published-port-path-routing-proxy.md) | One published port: a path-routing proxy in front of the stack; built, tested in the Python tier | proposed |
+| [ADR-056](ADR-056-idle-wake-listening.md) | Idle "Breaker Breaker" wake listening is off by default and runs only inside the microphone service | proposed; built and unit-tested on the JVM, not tried on a phone |
 | [ADR-057](ADR-057-training-service-runs-a-python-trainer.md) | The training service is Kotlin/Ktor and runs the trainer as a Python child process in the same image; samples kept until the user deletes them | proposed; the service is built, the trainer is not |
 
 Next free number: **ADR-053**.
