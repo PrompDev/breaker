@@ -109,4 +109,4 @@ existing ADR can then change: amended in place, or superseded by a new one.
 | [ADR-056](ADR-056-idle-wake-listening.md) | Idle "Breaker Breaker" wake listening is off by default and runs only inside the microphone service | proposed; built and unit-tested on the JVM, not tried on a phone |
 | [ADR-057](ADR-057-training-service-runs-a-python-trainer.md) | The training service is Kotlin/Ktor and runs the trainer as a Python child process in the same image; samples kept until the user deletes them | proposed; the service is built, the trainer is not |
 
-Next free number: **ADR-053**.
+Next free number: **ADR-058**.
