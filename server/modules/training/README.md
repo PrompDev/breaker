@@ -6,10 +6,11 @@ The per-user voice phrase training service. The phone uploads the user's recorde
 - the Kotlin/Ktor service with the six `/v1/training/*` operations of `openapi.yaml`;
 - the per-account sample and model store;
 - the job worker;
-- the check every model archive passes before it is offered.
+- the check every model archive passes before it is offered;
+- the Python trainer in `trainer/` (ADR-057, proposed): its input, pin, checkpoint and archive checks are unit-tested with fake training steps.
 
-**Not built:**
-- the Python trainer that makes a real model (ADR-057, proposed). Until it exists, a job with enough samples ends as `training_error`;
+**Not built or not run:**
+- a training run on real recordings. The trainer has run once on synthetic clips (2 steps, 11 s); its model loads in onnxruntime but is not tried in sherpa-onnx or on a phone. Without `BREAKER_TRAINING_TRAINER`, a job with enough samples ends as `training_error`;
 - the container image;
 - the compose overlay.
 
